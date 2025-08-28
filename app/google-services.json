@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1007666374814",
+    "project_id": "imageai-eaddb",
+    "storage_bucket": "imageai-eaddb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007666374814:android:443be0e3835dc77104338f",
+        "android_client_info": {
+          "package_name": "com.example.imageai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7puDUje7gJIWaDb2k8BVXliAOc_y-l9k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
